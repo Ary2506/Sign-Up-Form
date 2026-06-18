@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <form id="signupForm">
+
+            <h1>Signup</h1>
+
+            <input
+                type="text"
+                id="fullname"
+                placeholder="Full Name"
+                required>
+
+            <small id="nameError"></small>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email"
+                required>
+
+            <small id="emailError"></small>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required>
+
+            <small id="passwordError"></small>
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+                required>
+
+            <small id="confirmError"></small>
+
+            <input
+                type="date"
+                id="dob"
+                required>
+
+            <small id="dobError"></small>
+
+            <div class="radio-group">
+
+                <label>
+                    <input
+                        type="radio"
+                        name="profession"
+                        value="Student"
+                        required>
+                    Student
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="profession"
+                        value="Employee">
+                    Employee
+                </label>
+
+            </div>
+
+            <small id="radioError"></small>
+
+            <div class="checkbox">
+
+                <input
+                    type="checkbox"
+                    id="terms"
+                    required>
+
+                <label for="terms">
+                    I agree to all the Terms and conditions
+                </label>
+
+            </div>
+
+            <small id="termsError"></small>
+
+            <button type="submit">
+                Signup
+            </button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
